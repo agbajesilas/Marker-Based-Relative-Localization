@@ -1,0 +1,9 @@
+# raw recordings are attached to the data-v1 GitHub release (see data/README.md)
+data/**/*.r3d
+data/**/*.zip
+*.mp4
+__pycache__/
+*.pyc
+.DS_Store
+.~lock.*#
+Thumbs.db

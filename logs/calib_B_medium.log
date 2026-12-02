@@ -1,0 +1,125 @@
+a0_r1_d100.r3d: 464 frames, RGB 720x960, depth 192x256, fps 60, fx=685.7 fy=685.7 cx=362.6 cy=483.9, per-frame K: yes
+  detected 464/464 (100%), valid depth 100% of detected | median z_RGB 0.998 z_D 0.992 z_F 0.995 m | RGB 6.5 ms/frame
+a0_r2_d100.r3d: 383 frames, RGB 720x960, depth 192x256, fps 60, fx=685.7 fy=685.7 cx=362.6 cy=483.9, per-frame K: yes
+  detected 383/383 (100%), valid depth 100% of detected | median z_RGB 0.998 z_D 0.992 z_F 0.995 m | RGB 6.4 ms/frame
+a0_r3_d100.r3d: 362 frames, RGB 720x960, depth 192x256, fps 60, fx=685.7 fy=685.7 cx=362.6 cy=483.9, per-frame K: yes
+  detected 362/362 (100%), valid depth 100% of detected | median z_RGB 0.998 z_D 0.992 z_F 0.995 m | RGB 6.5 ms/frame
+a0_r4_d100.r3d: 311 frames, RGB 720x960, depth 192x256, fps 60, fx=686.0 fy=686.0 cx=362.5 cy=483.9, per-frame K: yes
+  detected 311/311 (100%), valid depth 100% of detected | median z_RGB 0.998 z_D 0.992 z_F 0.995 m | RGB 6.7 ms/frame
+a0_r5_d100.r3d: 336 frames, RGB 720x960, depth 192x256, fps 60, fx=686.0 fy=686.0 cx=362.6 cy=483.9, per-frame K: yes
+  detected 336/336 (100%), valid depth 100% of detected | median z_RGB 0.998 z_D 0.992 z_F 0.995 m | RGB 6.5 ms/frame
+a30_r1_d100.r3d: 374 frames, RGB 720x960, depth 192x256, fps 60, fx=687.1 fy=687.1 cx=362.6 cy=483.8, per-frame K: yes
+  detected 374/374 (100%), valid depth 100% of detected | median z_RGB 1.010 z_D 1.000 z_F 1.005 m | RGB 6.6 ms/frame
+a30_r2_d100.r3d: 316 frames, RGB 720x960, depth 192x256, fps 60, fx=687.1 fy=687.1 cx=362.6 cy=483.9, per-frame K: yes
+  detected 316/316 (100%), valid depth 100% of detected | median z_RGB 1.010 z_D 1.000 z_F 1.005 m | RGB 6.6 ms/frame
+a30_r3_d100.r3d: 235 frames, RGB 720x960, depth 192x256, fps 60, fx=687.1 fy=687.1 cx=362.5 cy=483.9, per-frame K: yes
+  detected 235/235 (100%), valid depth 100% of detected | median z_RGB 1.010 z_D 1.000 z_F 1.005 m | RGB 6.6 ms/frame
+a30_r4_d100.r3d: 176 frames, RGB 720x960, depth 192x256, fps 60, fx=687.1 fy=687.1 cx=362.6 cy=483.9, per-frame K: yes
+  detected 176/176 (100%), valid depth 100% of detected | median z_RGB 1.010 z_D 1.000 z_F 1.005 m | RGB 6.5 ms/frame
+a30_r5_d100.r3d: 301 frames, RGB 720x960, depth 192x256, fps 60, fx=687.1 fy=687.1 cx=362.5 cy=483.9, per-frame K: yes
+  detected 301/301 (100%), valid depth 100% of detected | median z_RGB 1.010 z_D 1.000 z_F 1.005 m | RGB 6.7 ms/frame
+a45_r1_d100.r3d: 340 frames, RGB 720x960, depth 192x256, fps 60, fx=686.8 fy=686.8 cx=362.6 cy=483.9, per-frame K: yes
+  detected 340/340 (100%), valid depth 100% of detected | median z_RGB 1.002 z_D 0.992 z_F 0.997 m | RGB 6.6 ms/frame
+a45_r2_d100.r3d: 313 frames, RGB 720x960, depth 192x256, fps 60, fx=687.1 fy=687.1 cx=362.5 cy=483.9, per-frame K: yes
+  detected 313/313 (100%), valid depth 100% of detected | median z_RGB 1.002 z_D 0.992 z_F 0.997 m | RGB 6.6 ms/frame
+a45_r3_d100.r3d: 272 frames, RGB 720x960, depth 192x256, fps 60, fx=687.2 fy=687.2 cx=362.6 cy=483.9, per-frame K: yes
+  detected 272/272 (100%), valid depth 100% of detected | median z_RGB 1.002 z_D 0.992 z_F 0.997 m | RGB 6.8 ms/frame
+a45_r4_d100.r3d: 241 frames, RGB 720x960, depth 192x256, fps 60, fx=687.1 fy=687.1 cx=362.6 cy=483.9, per-frame K: yes
+  detected 241/241 (100%), valid depth 100% of detected | median z_RGB 1.002 z_D 0.992 z_F 0.997 m | RGB 6.5 ms/frame
+a45_r5_d100.r3d: 315 frames, RGB 720x960, depth 192x256, fps 60, fx=687.1 fy=687.1 cx=362.5 cy=483.9, per-frame K: yes
+  detected 315/315 (100%), valid depth 100% of detected | median z_RGB 1.002 z_D 0.992 z_F 0.997 m | RGB 6.6 ms/frame
+a0_r1_d200.r3d: 374 frames, RGB 720x960, depth 192x256, fps 60, fx=683.7 fy=683.7 cx=362.5 cy=483.8, per-frame K: yes
+  detected 374/374 (100%), valid depth 100% of detected | median z_RGB 2.047 z_D 2.006 z_F 2.027 m | RGB 5.7 ms/frame
+a0_r2_d200.r3d: 315 frames, RGB 720x960, depth 192x256, fps 60, fx=683.4 fy=683.4 cx=362.5 cy=483.8, per-frame K: yes
+  detected 315/315 (100%), valid depth 100% of detected | median z_RGB 2.047 z_D 2.006 z_F 2.027 m | RGB 5.9 ms/frame
+a0_r3_d200.r3d: 323 frames, RGB 720x960, depth 192x256, fps 60, fx=683.4 fy=683.4 cx=362.5 cy=483.8, per-frame K: yes
+  detected 323/323 (100%), valid depth 100% of detected | median z_RGB 2.047 z_D 2.006 z_F 2.026 m | RGB 5.9 ms/frame
+a0_r4_d200.r3d: 266 frames, RGB 720x960, depth 192x256, fps 60, fx=683.4 fy=683.4 cx=362.5 cy=483.8, per-frame K: yes
+  detected 266/266 (100%), valid depth 100% of detected | median z_RGB 2.047 z_D 2.006 z_F 2.026 m | RGB 6.1 ms/frame
+a0_r5_d200.r3d: 252 frames, RGB 720x960, depth 192x256, fps 60, fx=683.4 fy=683.4 cx=362.5 cy=483.8, per-frame K: yes
+  detected 252/252 (100%), valid depth 100% of detected | median z_RGB 2.048 z_D 2.006 z_F 2.027 m | RGB 5.9 ms/frame
+a30_r1_d200.r3d: 277 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 277/277 (100%), valid depth 100% of detected | median z_RGB 2.044 z_D 1.979 z_F 2.012 m | RGB 5.9 ms/frame
+a30_r2_d200.r3d: 278 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 278/278 (100%), valid depth 100% of detected | median z_RGB 2.044 z_D 1.980 z_F 2.013 m | RGB 5.9 ms/frame
+a30_r3_d200.r3d: 376 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 376/376 (100%), valid depth 100% of detected | median z_RGB 2.044 z_D 1.980 z_F 2.013 m | RGB 6.0 ms/frame
+a30_r4_d200.r3d: 285 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 285/285 (100%), valid depth 100% of detected | median z_RGB 2.044 z_D 1.980 z_F 2.012 m | RGB 5.8 ms/frame
+a30_r5_d200.r3d: 271 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 271/271 (100%), valid depth 100% of detected | median z_RGB 2.044 z_D 1.979 z_F 2.012 m | RGB 6.0 ms/frame
+a45_r1_d200.r3d: 235 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 235/235 (100%), valid depth 100% of detected | median z_RGB 2.034 z_D 1.954 z_F 1.995 m | RGB 5.7 ms/frame
+a45_r2_d200.r3d: 330 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 330/330 (100%), valid depth 100% of detected | median z_RGB 2.035 z_D 1.952 z_F 1.994 m | RGB 5.7 ms/frame
+a45_r3_d200.r3d: 334 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 334/334 (100%), valid depth 100% of detected | median z_RGB 2.035 z_D 1.952 z_F 1.994 m | RGB 5.7 ms/frame
+a45_r4_d200.r3d: 294 frames, RGB 720x960, depth 192x256, fps 60, fx=684.1 fy=684.1 cx=362.5 cy=483.8, per-frame K: yes
+  detected 294/294 (100%), valid depth 100% of detected | median z_RGB 2.035 z_D 1.951 z_F 1.993 m | RGB 5.7 ms/frame
+a45_r5_d200.r3d: 445 frames, RGB 720x960, depth 192x256, fps 60, fx=684.8 fy=684.8 cx=362.4 cy=483.9, per-frame K: yes
+  detected 445/445 (100%), valid depth 100% of detected | median z_RGB 2.005 z_D 1.928 z_F 1.966 m | RGB 7.0 ms/frame
+a0_r1_d300.r3d: 287 frames, RGB 720x960, depth 192x256, fps 60, fx=684.3 fy=684.3 cx=362.5 cy=483.9, per-frame K: yes
+  detected 287/287 (100%), valid depth 100% of detected | median z_RGB 3.065 z_D 3.004 z_F 3.035 m | RGB 7.1 ms/frame
+a0_r2_d300.r3d: 300 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 300/300 (100%), valid depth 100% of detected | median z_RGB 3.060 z_D 3.002 z_F 3.031 m | RGB 7.0 ms/frame
+a0_r3_d300.r3d: 270 frames, RGB 720x960, depth 192x256, fps 60, fx=683.9 fy=683.9 cx=362.5 cy=483.8, per-frame K: yes
+  detected 270/270 (100%), valid depth 100% of detected | median z_RGB 3.061 z_D 3.004 z_F 3.032 m | RGB 7.2 ms/frame
+a0_r4_d300.r3d: 288 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 288/288 (100%), valid depth 100% of detected | median z_RGB 3.057 z_D 3.003 z_F 3.030 m | RGB 7.1 ms/frame
+a0_r5_d300.r3d: 312 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 312/312 (100%), valid depth 100% of detected | median z_RGB 3.062 z_D 3.002 z_F 3.032 m | RGB 7.1 ms/frame
+a30_r1_d300.r3d: 323 frames, RGB 720x960, depth 192x256, fps 60, fx=684.8 fy=684.8 cx=362.5 cy=483.8, per-frame K: yes
+  detected 323/323 (100%), valid depth 100% of detected | median z_RGB 3.073 z_D 3.010 z_F 3.042 m | RGB 7.6 ms/frame
+a30_r2_d300.r3d: 301 frames, RGB 720x960, depth 192x256, fps 60, fx=685.1 fy=685.1 cx=362.5 cy=483.8, per-frame K: yes
+  detected 301/301 (100%), valid depth 100% of detected | median z_RGB 3.065 z_D 3.014 z_F 3.040 m | RGB 7.6 ms/frame
+a30_r3_d300.r3d: 288 frames, RGB 720x960, depth 192x256, fps 60, fx=685.1 fy=685.1 cx=362.5 cy=483.8, per-frame K: yes
+  detected 288/288 (100%), valid depth 100% of detected | median z_RGB 3.064 z_D 3.016 z_F 3.039 m | RGB 7.7 ms/frame
+a30_r4_d300.r3d: 233 frames, RGB 720x960, depth 192x256, fps 60, fx=685.1 fy=685.1 cx=362.5 cy=483.8, per-frame K: yes
+  detected 233/233 (100%), valid depth 100% of detected | median z_RGB 3.065 z_D 3.018 z_F 3.042 m | RGB 7.6 ms/frame
+a30_r5_d300.r3d: 274 frames, RGB 720x960, depth 192x256, fps 60, fx=685.1 fy=685.1 cx=362.5 cy=483.8, per-frame K: yes
+  detected 274/274 (100%), valid depth 100% of detected | median z_RGB 3.067 z_D 3.020 z_F 3.044 m | RGB 7.4 ms/frame
+a45_r1_d300.r3d: 239 frames, RGB 720x960, depth 192x256, fps 60, fx=684.8 fy=684.8 cx=362.5 cy=483.8, per-frame K: yes
+  detected 239/239 (100%), valid depth 100% of detected | median z_RGB 3.057 z_D 3.010 z_F 3.034 m | RGB 7.5 ms/frame
+a45_r2_d300.r3d: 285 frames, RGB 720x960, depth 192x256, fps 60, fx=685.4 fy=685.4 cx=362.5 cy=483.8, per-frame K: yes
+  detected 285/285 (100%), valid depth 100% of detected | median z_RGB 3.059 z_D 3.010 z_F 3.036 m | RGB 7.6 ms/frame
+a45_r3_d300.r3d: 286 frames, RGB 720x960, depth 192x256, fps 60, fx=685.4 fy=685.4 cx=362.5 cy=483.8, per-frame K: yes
+  detected 286/286 (100%), valid depth 100% of detected | median z_RGB 3.057 z_D 3.012 z_F 3.035 m | RGB 7.5 ms/frame
+a45_r4_d300.r3d: 333 frames, RGB 720x960, depth 192x256, fps 60, fx=685.5 fy=685.5 cx=362.5 cy=483.8, per-frame K: yes
+  detected 333/333 (100%), valid depth 100% of detected | median z_RGB 3.057 z_D 3.012 z_F 3.035 m | RGB 7.4 ms/frame
+a45_r5_d300.r3d: 318 frames, RGB 720x960, depth 192x256, fps 60, fx=685.4 fy=685.4 cx=362.5 cy=483.8, per-frame K: yes
+  detected 318/318 (100%), valid depth 100% of detected | median z_RGB 3.056 z_D 3.015 z_F 3.035 m | RGB 7.5 ms/frame
+a0_r1_d400.r3d: 273 frames, RGB 720x960, depth 192x256, fps 60, fx=685.4 fy=685.4 cx=362.6 cy=483.8, per-frame K: yes
+  detected 270/273 (99%), valid depth 71% of detected | median z_RGB 4.040 z_D 4.109 z_F 4.067 m | RGB 7.2 ms/frame
+a0_r2_d400.r3d: 260 frames, RGB 720x960, depth 192x256, fps 60, fx=684.8 fy=684.8 cx=362.5 cy=483.8, per-frame K: yes
+  detected 260/260 (100%), valid depth 47% of detected | median z_RGB 4.034 z_D 4.113 z_F 4.050 m | RGB 7.1 ms/frame
+a0_r3_d400.r3d: 229 frames, RGB 720x960, depth 192x256, fps 60, fx=684.3 fy=684.3 cx=362.5 cy=483.8, per-frame K: yes
+  detected 229/229 (100%), valid depth 93% of detected | median z_RGB 4.025 z_D 4.109 z_F 4.067 m | RGB 7.0 ms/frame
+a0_r4_d400.r3d: 213 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 213/213 (100%), valid depth 71% of detected | median z_RGB 4.022 z_D 4.113 z_F 4.060 m | RGB 6.8 ms/frame
+a0_r5_d400.r3d: 277 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 277/277 (100%), valid depth 40% of detected | median z_RGB 4.022 z_D 4.109 z_F 4.035 m | RGB 6.8 ms/frame
+a30_r1_d400.r3d: 320 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 318/320 (99%), valid depth 0% of detected | median z_RGB 4.057 z_D 4.203 z_F 4.057 m | RGB 6.9 ms/frame
+a30_r2_d400.r3d: 361 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 360/361 (100%), valid depth 2% of detected | median z_RGB 4.055 z_D 4.129 z_F 4.056 m | RGB 6.9 ms/frame
+a30_r3_d400.r3d: 257 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 257/257 (100%), valid depth 0% of detected | median z_RGB 4.049 z_D n/a z_F 4.049 m | RGB 7.0 ms/frame
+a30_r4_d400.r3d: 343 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.5 cy=483.8, per-frame K: yes
+  detected 343/343 (100%), valid depth 0% of detected | median z_RGB 4.051 z_D n/a z_F 4.051 m | RGB 6.8 ms/frame
+a30_r5_d400.r3d: 311 frames, RGB 720x960, depth 192x256, fps 60, fx=684.0 fy=684.0 cx=362.6 cy=483.9, per-frame K: yes
+  detected 309/311 (99%), valid depth 1% of detected | median z_RGB 4.021 z_D 4.119 z_F 4.021 m | RGB 6.8 ms/frame
+a45_r1_d400.r3d: 289 frames, RGB 720x960, depth 192x256, fps 60, fx=684.2 fy=684.2 cx=362.5 cy=483.8, per-frame K: yes
+  detected 280/289 (97%), valid depth 30% of detected | median z_RGB 4.050 z_D 4.125 z_F 4.067 m | RGB 7.0 ms/frame
+a45_r2_d400.r3d: 362 frames, RGB 720x960, depth 192x256, fps 60, fx=684.2 fy=684.2 cx=362.5 cy=483.7, per-frame K: yes
+  detected 353/362 (98%), valid depth 29% of detected | median z_RGB 4.044 z_D 4.133 z_F 4.062 m | RGB 6.8 ms/frame
+a45_r3_d400.r3d: 344 frames, RGB 720x960, depth 192x256, fps 60, fx=684.3 fy=684.3 cx=362.5 cy=483.8, per-frame K: yes
+  detected 334/344 (97%), valid depth 32% of detected | median z_RGB 4.038 z_D 4.131 z_F 4.053 m | RGB 6.9 ms/frame
+a45_r4_d400.r3d: 349 frames, RGB 720x960, depth 192x256, fps 60, fx=684.4 fy=684.4 cx=362.5 cy=483.8, per-frame K: yes
+  detected 326/349 (93%), valid depth 22% of detected | median z_RGB 4.044 z_D 4.121 z_F 4.050 m | RGB 6.7 ms/frame
+a45_r5_d400.r3d: 311 frames, RGB 720x960, depth 192x256, fps 60, fx=684.4 fy=684.4 cx=362.5 cy=483.7, per-frame K: yes
+  detected 293/311 (94%), valid depth 24% of detected | median z_RGB 4.043 z_D 4.129 z_F 4.061 m | RGB 6.9 ms/frame
+
+Mean |step error| (m) by method:
+  z_rgb  n= 43  MAE=0.0282  SD=0.0125
+  z_d    n= 43  MAE=0.0565  SD=0.0457
+  z_f    n= 43  MAE=0.0305  SD=0.0219

@@ -1,0 +1,63 @@
+{
+  "mode": "arkit_ratio",
+  "source": "2026-11-28--00-21-32.r3d (ChArUco on monitor, focus locked)",
+  "image_size_wh": [
+    720,
+    960
+  ],
+  "n_views": 150,
+  "rms_px": 0.14563794051698706,
+  "K": [
+    [
+      686.750921923437,
+      0,
+      362.4
+    ],
+    [
+      0,
+      686.4668779517801,
+      483.9
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "dist_k1k2p1p2k3": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "K_record3d": [
+    [
+      681.6014892578125,
+      0,
+      362.4
+    ],
+    [
+      0,
+      681.6014892578125,
+      483.9
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "arkit_fx_mean": 681.6014892578125,
+  "ratio_fx": 1.007554902309899,
+  "ratio_fy": 1.0071381720413572,
+  "fx_subset_sd_px": 2.6875861640105567,
+  "board": {
+    "cols": 7,
+    "rows": 5,
+    "square_mm": 61.6,
+    "marker_mm": 45.8,
+    "dict": "DICT_5X5_100"
+  },
+  "variant": "focal ratio only: no distortion, ARKit principal point"
+}

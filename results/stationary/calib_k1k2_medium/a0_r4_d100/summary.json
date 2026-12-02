@@ -1,0 +1,23 @@
+{
+  "n_frames": 311,
+  "n_detected": 311,
+  "n_valid_depth": 311,
+  "detection_rate": 1.0,
+  "valid_depth_rate": 1.0,
+  "fused_availability": 1.0,
+  "z_rgb_med": 1.01052,
+  "z_rgb_iqr": 0.000300000000000189,
+  "z_d_med": 0.9917,
+  "z_d_iqr": 0.0009799999999999809,
+  "z_f_med": 1.00112,
+  "z_rgb_med_matched": 1.01052,
+  "z_d_med_matched": 0.9917,
+  "z_f_med_matched": 1.00112,
+  "view_angle_med": 4.20264,
+  "t_rgb_ms_mean": 4.7308585209003216,
+  "t_depth_ms_mean": 0.24064308681672028,
+  "recording": "a0_r4_d100",
+  "angle": 0,
+  "run": 4,
+  "tape_m": 1.0
+}

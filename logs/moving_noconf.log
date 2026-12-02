@@ -1,0 +1,2 @@
+2026-11-28--13-46-46.r3d: 4997 frames, RGB 720x960, depth 192x256, fps 60, fx=680.3 fy=680.3 cx=362.0 cy=484.0, per-frame K: yes
+  detected 4987/4997 (100%), valid depth 53% of detected | median z_RGB 2.083 z_D 1.468 z_F 2.063 m | RGB 4.7 ms/frame
