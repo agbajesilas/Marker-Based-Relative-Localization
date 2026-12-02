@@ -1,6 +1,6 @@
 # RGB and LiDAR-Assisted Relative Localization of a Marked Object
 
-CSE 6367 final project, University of Texas at Arlington. Silas Agbaje, Bhumika Pandey.
+Computer vision class project, University of Texas at Arlington. Silas Agbaje, Bhumika Pandey.
 
 A fixed iPhone watches a box carrying a 15 cm ArUco marker. We estimate the box's forward
 distance from the phone in two ways and compare them with a tape measure:
